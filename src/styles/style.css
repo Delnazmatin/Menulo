@@ -1,0 +1,385 @@
+body {
+  background-image: url(../assets/icons/background.jpg);
+  background-size: fit;
+  background-repeat: no-repeat;
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  overflow: auto;
+}
+* {
+  box-sizing: border-box;
+}
+.container {
+  display: grid;
+  grid-template-areas: "sidebar content";
+  grid-template-columns: 20% 80%;
+  margin: 0;
+  padding: 2vw;
+  min-height: 100vh;
+}
+.sidebar {
+  grid-area: sidebar;
+  background-color: white;
+  padding: 20px;
+}
+.content {
+  grid-area: content;
+  background-color: rgb(245, 242, 250);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+a {
+  color: black;
+}
+
+.logo {
+  text-align: center;
+}
+.logo img {
+  width: 150px;
+  height: fit-content;
+}
+.sidebarList {
+  text-align: left;
+}
+.sidebarList ul {
+  list-style: none;
+  margin: 35px 0 0 0;
+  padding: 0;
+}
+.sidebarList li {
+  width: 100%;
+  height: 100%;
+  padding: 5px;
+  margin-top: 4px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.svgIcon {
+  display: inline-block;
+}
+.nameOfSideBarItems {
+  display: inline;
+  width: 100%;
+  height: 100%;
+}
+.sidebarList a {
+  width: 100%;
+  align-items: center;
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  text-decoration: none;
+}
+.svgIcon svg {
+  font-size: 25px;
+  margin-right: 25px;
+}
+.sidebarList li:hover {
+  border-radius: 8px;
+  border: 1px solid rgb(255, 136, 0);
+  .svgIcon svg {
+    color: rgb(255, 136, 0);
+  }
+}
+.toggleButton.open {
+  position: fixed;
+  top: 28px;
+  left: 15px;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  padding: 10px;
+  z-index: 1000;
+  background-color: white;
+  color: cadetblue;
+  border: 1px solid cadetblue;
+}
+.toggleButton.close {
+  position: absolute;
+  top: 28px;
+  right: 15px;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  padding: 10px;
+  z-index: 1001;
+  background-color: white;
+  color: cadetblue;
+  border: 1px solid cadetblue;
+}
+.toggleIcon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.topOfPage {
+  display: grid;
+  grid-template-areas:
+    "searchContainer"
+    "categoryContainer";
+  grid-template-rows: auto auto;
+}
+.searchContainer {
+  grid-area: searchContainer;
+  height: fit-content;
+}
+.searchBox {
+  width: 250px;
+  height: 32px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  border: 1px solid gray;
+  background-color: white;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+.searchBox:hover {
+  border-color: rgb(255, 136, 0);
+}
+.searchBox span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 10px;
+  height: 100%;
+}
+.searchBox input {
+  flex-grow: 1;
+  height: 100%;
+  margin: 0;
+  padding: 0 10px;
+  border: none;
+  outline: none;
+  border-radius: 5px;
+}
+
+.categoryContainer {
+  grid-area: categoryContainer;
+  height: fit-content;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  overflow-x: scroll;
+  scrollbar-width: thin;
+}
+.CategoryBox {
+  margin: 10px 0 20px;
+}
+.CategoryBox ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+}
+.CategoryBox li {
+  display: inline-block;
+}
+.categoryButton {
+  display: inline-block;
+  width: 80px;
+  padding: 5px;
+  border: 1px solid rgb(255, 182, 231);
+  border-radius: 3px;
+  font-size: 12px;
+  margin-right: 10px;
+  background-color: rgb(236, 230, 247);
+}
+.categoryButton:active {
+  border-color: rgb(255, 136, 0);
+}
+.cartContent {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+.cartContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+.cart {
+  display: flex;
+  flex-direction: column;
+  border-radius: 5px;
+  border: 1px solid rgb(255, 182, 231);
+  width: 200px;
+  min-height: 250px;
+  overflow: visible;
+  background-color: white;
+}
+.explainFood {
+  text-align: left;
+  padding-left: 10px;
+  min-height: 70px;
+  flex-grow: 1;
+}
+.imageFood {
+  background-color: rgb(253, 242, 249);
+  width: 100%;
+  height: 180px;
+  border-radius: 5px 5px 0px 0px;
+}
+.imageFood img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 5px 5px 0px 0px;
+}
+.cart h3 {
+  margin: 0;
+  padding: 5px 0;
+}
+.cart h5 {
+  margin: 0;
+  color: cadetblue;
+}
+.cart p {
+  color: gray;
+  font-size: 10px;
+  padding-top: 10px;
+}
+.buttonContainer {
+  text-align: center;
+  margin: 10px;
+}
+.buttonContainer p {
+  display: inline;
+  padding: 0px 10px;
+}
+.counter {
+  background-color: transparent;
+  border: 1px solid cadetblue;
+  border-radius: 5px;
+  width: 25px;
+  height: 25px;
+}
+.counter:active {
+  border-color: rgb(255, 136, 0);
+}
+
+.orderTitle {
+  margin-top: 0px;
+  padding-left: 25px;
+}
+.orderContainer {
+  background-color: white;
+  padding: 10px;
+}
+.orderTable {
+  width: 100%;
+  text-align: center;
+}
+table {
+  border-collapse: collapse;
+}
+td:first-child {
+  text-align: left;
+}
+th,
+td {
+  padding: 10px 0px;
+  text-align: center;
+}
+th {
+  padding: 5px;
+  border-bottom: 1px solid lightgray;
+}
+tfoot {
+  width: 100%;
+  text-align: left;
+  font-weight: bold;
+  border-top: 1px solid lightgray;
+}
+.tName {
+  width: 60%;
+  text-align: left;
+}
+.tCount {
+  width: 20%;
+}
+.tCost {
+  width: 20%;
+}
+
+@media (max-width: 800px) {
+  .container {
+    grid-template-columns: 15% 85%;
+  }
+  .logo img {
+    width: 80px;
+  }
+  .sidebar {
+    padding: 5px;
+  }
+  .svgIcon svg {
+    font-size: 15px;
+    margin-right: 10px;
+  }
+  .nameOfSideBarItems {
+    font-size: smaller;
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    grid-template-areas: "content";
+    grid-template-columns: 100%;
+    grid-template-rows: 1fr;
+  }
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: -30%;
+    width: 30%;
+    height: 100%;
+    transition: left 0.3s ease;
+    z-index: 900;
+    margin: 0;
+    padding: 20px;
+  }
+  .toggleButton.open {
+    display: block;
+  }
+  .toggleButton.close {
+    display: block;
+  }
+  .sidebar.open {
+    left: 0;
+  }
+  .logo {
+    text-align: left;
+    margin-top: 5px;
+  }
+  .searchBox {
+    margin-left: 30px;
+  }
+  .cartContainer {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+  }
+  .cart h3 {
+    font-size: 15px;
+  }
+  .cart h5 {
+    font-size: 12px;
+  }
+  .cart p {
+    font-size: 9px;
+  }
+  .counter {
+    width: 20px;
+    height: 20px;
+  }
+  .buttonContainer p {
+    font-size: 9px;
+    padding: 0px 8px;
+  }
+}
