@@ -1,45 +1,40 @@
-# 🍽️ Online Restaurant Menu Service
+# MenuLo
 
-An elegant and responsive **online restaurant menu service** built with **React** and **Vite**.  
-The app dynamically loads menu data from a **JSON file**, rendering categories, dishes, and details using reusable components.  
-It’s designed with **pure CSS** for a clean and modern look and can easily integrate with an ordering or reservation system.
+A responsive restaurant menu application built with React and Context API. The project allows users to browse menu items by category, search for specific items, manage quantities, and review their order summary before checkout.
 
----
+## Overview
 
-## ✨ Features
+MenuLo is designed to simulate a food ordering experience. Users can explore menu categories, add or remove items from their order, and view a dedicated order page displaying selected items and the total price.
 
-- 📋 Dynamic menu rendering from JSON data
-- 💎 Reusable and well-structured React components
-- 📱 Fully responsive design with pure CSS
-- ⚡ Fast and lightweight setup powered by Vite
-- 🧭 Smooth and intuitive navigation
-- 🧩 Easy integration with future ordering or reservation systems
+## Features
 
----
+- Browse menu items by category
+- Search menu items
+- Add items to the order
+- Increase or decrease item quantities
+- Remove items from the order
+- View order summary
+- Calculate total order price
+- Responsive design for mobile, tablet, and desktop devices
 
-## 🛠️ Tech Stack
+## Technologies Used
 
-- **React** – UI library
-- **Vite** – Development and build tool
-- **CSS** – Styling and responsiveness
-- **JSON** – Data source for menu items
+- React
+- Context API
+- JavaScript (ES6+)
+- CSS3
 
----
+## Screenshot
 
-## 🚀 Getting Started
+![MenuLo Screenshot](./public/screenshot/menulo-screenshot.png)
 
-Follow these steps to run the project locally:
+## Learning Goals
 
-```bash
-# 1. Clone the repository
-git clone https://github.com/Delnazmatin/Menulo.git
+This project was built to practice:
 
-# 2. Navigate to the project folder
-cd Menulo
-
-# 3. Install dependencies
-npm install
-
-# 4. Run the development server
-npm run dev
-```
+- Global state management with Context API
+- Component communication in React
+- Dynamic rendering and filtering
+- Search functionality
+- Cart and order management logic
+- Responsive UI design
